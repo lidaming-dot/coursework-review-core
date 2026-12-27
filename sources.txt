@@ -1,0 +1,10 @@
+-encoding
+UTF-8
+-d
+out
+src/Records.java
+src/Ports.java
+src/OriginalCoursework.java
+src/OriginalJournal.java
+src/Example.java
+src/Checks.java
